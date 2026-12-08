@@ -157,6 +157,7 @@
 - [Time MCP Server](https://aiassetsdirectory.com/mcp-servers/mcp-time) - Official reference MCP server for time and IANA timezone conversion, with automatic system-timezone detection. (`MIT`, verified, [source](https://github.com/modelcontextprotocol/servers/tree/main/src/time))
 - [Agent Payment Node (APN)](https://aiassetsdirectory.com/mcp-servers/agent-payment-node) - Local-first payment runtime and MCP server that lets AI agents prepare x402, USDC and on-chain payments while the owner sets limits and approves each spend in a terminal. (`MIT`, [source](https://github.com/nuanu-ai/agent-payment-node))
 - [Kleap MCP & CLI](https://aiassetsdirectory.com/mcp-servers/kleap-cli) - Lets AI agents edit and publish websites on Kleap using their own generated code or Kleap's AI, then check deployment status before sharing the URL. (`MIT`, [source](https://github.com/kleaphq/cli))
+- [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) - MIT-licensed Streamable HTTP MCP pair (`https://imbawallet.com/mcp/docs` keyless + `https://imbawallet.com/mcp/spend` Ed25519 prepaid) & Claude Code plugin (`/plugin marketplace add IMBAwallet/agent-mcp`) for virtual Visa/Mastercard cards, 150+ country travel eSIMs, ~20,000 gift cards, and KYT checks with zero crypto-withdrawal endpoints.
 
 ## Copilot Agents (30)
 
