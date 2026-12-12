@@ -11,7 +11,7 @@
 ## Contents
 
 - [Claude Skills (109)](#claude-skills-109)
-- [MCP Servers (24)](#mcp-servers-24)
+- [MCP Servers (25)](#mcp-servers-25)
 - [Copilot Agents (30)](#copilot-agents-30)
 - [AI Workflows (6)](#ai-workflows-6)
 - [Cursor Rules (2)](#cursor-rules-2)
@@ -131,7 +131,7 @@
 - [Generative Media Skills](https://aiassetsdirectory.com/claude-skills/generative-media-skills) - A Core/Library collection of 41 SKILL.md recipes (cinematography, branding, product ads, UGC video) that drive 100+ image/video/audio models through the MuAPI backend, for Claude Code, Cursor, Gemini CLI and OpenCode. (`MIT`, [source](https://github.com/SamurAIGPT/Generative-Media-Skills))
 - [Magic Hour Image to Video](https://aiassetsdirectory.com/claude-skills/magic-hour-image-to-video) - Guides an agent through turning a photo into a short Magic Hour video, fixing the still frame first so identity, product and text stay intact before it spends credits on motion. (`MIT`, [source](https://github.com/magichourhq/skills/tree/main/skills/magic-hour-image-to-video))
 
-## MCP Servers (24)
+## MCP Servers (25)
 
 - [Awesome MCP Servers](https://aiassetsdirectory.com/mcp-servers/awesome-mcp-servers) - The largest community catalog of MCP servers: thousands of entries across dozens of categories (databases, browser automation, cloud, communication and more), tagged by language and scope. (`MIT`, verified, [source](https://github.com/punkpeye/awesome-mcp-servers))
 - [Context7](https://aiassetsdirectory.com/mcp-servers/context7-mcp) - Pulls updated, version-specific documentation and code examples straight from the source into your prompt, so agents stop citing outdated APIs or hallucinating ones that don't exist. (`MIT`, verified, [source](https://github.com/upstash/context7))
@@ -157,6 +157,7 @@
 - [Time MCP Server](https://aiassetsdirectory.com/mcp-servers/mcp-time) - Official reference MCP server for time and IANA timezone conversion, with automatic system-timezone detection. (`MIT`, verified, [source](https://github.com/modelcontextprotocol/servers/tree/main/src/time))
 - [Agent Payment Node (APN)](https://aiassetsdirectory.com/mcp-servers/agent-payment-node) - Local-first payment runtime and MCP server that lets AI agents prepare x402, USDC and on-chain payments while the owner sets limits and approves each spend in a terminal. (`MIT`, [source](https://github.com/nuanu-ai/agent-payment-node))
 - [Kleap MCP & CLI](https://aiassetsdirectory.com/mcp-servers/kleap-cli) - Lets AI agents edit and publish websites on Kleap using their own generated code or Kleap's AI, then check deployment status before sharing the URL. (`MIT`, [source](https://github.com/kleaphq/cli))
+- [Kunavo MCP](https://github.com/cooldk/kunavo-mcp) - Look up model prices and track paid video or music generation by task ID. (`MIT`, unverified)
 
 ## Copilot Agents (30)
 
