@@ -10,7 +10,7 @@
 
 ## Contents
 
-- [Claude Skills (109)](#claude-skills-109)
+- [Claude Skills (110)](#claude-skills-110)
 - [MCP Servers (24)](#mcp-servers-24)
 - [Copilot Agents (30)](#copilot-agents-30)
 - [AI Workflows (6)](#ai-workflows-6)
@@ -19,7 +19,7 @@
 
 ---
 
-## Claude Skills (109)
+## Claude Skills (110)
 
 - [Frontend Design](https://aiassetsdirectory.com/claude-skills/frontend-design) - Generates distinctive, production-grade UI that avoids generic "AI slop," with bold typography, cohesive color, and precise motion, implemented as real code. (`Apache-2.0`, verified, [source](https://github.com/anthropics/skills/tree/main/skills/frontend-design))
 - [UI UX Pro Max](https://aiassetsdirectory.com/claude-skills/ui-ux-pro-max) - Gives your coding agent a searchable design database (styles, palettes, font pairings, UX rules and stack guidelines) so it generates a full design system before writing UI code, and never installs software on your machine. If Python is missing, it asks you to install it. (`MIT`, verified, [source](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill))
@@ -130,6 +130,7 @@
 - [Claude Ads](https://aiassetsdirectory.com/claude-skills/claude-ads) - Turns your ad account data into evidence-backed audits, plans and creative briefs across all 12 major ad platforms, and only touches a live campaign once you've explicitly approved the change. (`MIT`, [source](https://github.com/AgriciDaniel/claude-ads))
 - [Generative Media Skills](https://aiassetsdirectory.com/claude-skills/generative-media-skills) - A Core/Library collection of 41 SKILL.md recipes (cinematography, branding, product ads, UGC video) that drive 100+ image/video/audio models through the MuAPI backend, for Claude Code, Cursor, Gemini CLI and OpenCode. (`MIT`, [source](https://github.com/SamurAIGPT/Generative-Media-Skills))
 - [Magic Hour Image to Video](https://aiassetsdirectory.com/claude-skills/magic-hour-image-to-video) - Guides an agent through turning a photo into a short Magic Hour video, fixing the still frame first so identity, product and text stay intact before it spends credits on motion. (`MIT`, [source](https://github.com/magichourhq/skills/tree/main/skills/magic-hour-image-to-video))
+- [build-rattle](https://github.com/Devanshupardeshi/understanding-rattle/tree/main/skills/build-rattle) - Guides AI agents through building complete Rattle applications from a user brief with 11 chapters on contracts, code and tests. (`MIT`, unverified)
 
 ## MCP Servers (24)
 
